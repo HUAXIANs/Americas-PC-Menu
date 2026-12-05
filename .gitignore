@@ -1,0 +1,9 @@
+/target
+**/*.rs.bk
+*.pdb
+*.log
+*.zip
+americas_presets.json
+locations.txt
+.DS_Store
+Thumbs.db

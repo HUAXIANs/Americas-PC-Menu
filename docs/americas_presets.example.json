@@ -1,0 +1,15 @@
+{
+  "locations": [
+    { "category": "Houses / apartments", "name": "Example Safe House", "x": 100.0, "y": -200.0, "z": 25.0 },
+    { "category": "Auto shops", "name": "Example Garage", "x": 450.5, "y": -820.25, "z": 18.0 }
+  ],
+  "vehicles": [
+    { "name": "example_coupe", "hash": "0x12345678" }
+  ],
+  "peds": [
+    { "name": "example_ped", "hash": "0x87654321" }
+  ],
+  "items": [
+    { "name": "example_pistol", "hash": "0x11223344" }
+  ]
+}

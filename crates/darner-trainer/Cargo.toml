@@ -1,0 +1,21 @@
+[package]
+name = "darner-trainer"
+description = "Standalone native PC Americas Mod Menu & Trainer engine for GTA VI (Xbox Series v1.0.2.1 via Darner / VIctory-RTX)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+tracing.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { workspace = true, features = [
+    "Win32_System_Memory",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+] }
+
+[lints]
+workspace = true
